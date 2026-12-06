@@ -161,6 +161,17 @@ cd backend
 npm start
 ```
 
+For a deployed backend, configure environment variables in the hosting
+provider's settings rather than committing a production `.env` file. Set
+`MONGODB_URI` to your Atlas connection string and include the database name
+(for example, `/resume_analyzer` after the cluster hostname). Also set
+`GEMINI_API_KEY` and `CLIENT_URL` to the deployed frontend's origin. Use the
+provider-assigned `PORT` when required by the host. Set `VITE_API_URL` to the
+deployed backend API URL when building the frontend.
+
+After deployment, check `GET /api/health` and confirm `databaseConnected` is
+`true`; otherwise, the backend is using temporary in-memory storage.
+
 ## API
 
 ### Health Check
