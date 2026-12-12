@@ -169,6 +169,11 @@ provider's settings rather than committing a production `.env` file. Set
 provider-assigned `PORT` when required by the host. Set `VITE_API_URL` to the
 deployed backend API URL when building the frontend.
 
+Configured deployment URLs:
+- Frontend: `https://ai-resume-analyzer-frontend-psi.vercel.app`
+- Backend: `https://ai-resume-analyzer-backend-ivory.vercel.app`
+- Health check: `https://ai-resume-analyzer-backend-ivory.vercel.app/api/health`
+
 After deployment, check `GET /api/health` and confirm `databaseConnected` is
 `true`; otherwise, the backend is using temporary in-memory storage.
 
